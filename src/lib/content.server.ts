@@ -1,9 +1,9 @@
 import "@tanstack/react-start/server-only";
-import type { FrontmatterValue } from "@/lib/frontmatter";
 import {
 	generatedContentEntries,
 	generatedNowContent,
 } from "@/generated/content.generated";
+import type { FrontmatterValue } from "@/lib/frontmatter";
 
 type ContentTypeConfig = {
 	sourceDir: string;

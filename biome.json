@@ -13,8 +13,10 @@
 			"**/.vscode/**/*",
 			"**/index.html",
 			"**/vite.config.ts",
+			"!**/dist",
 			"!**/src/routeTree.gen.ts",
 			"!**/src/generated/content.generated.ts",
+			"!**/src/generated/content-prerender.generated.ts",
 			"!**/src/styles.css"
 		]
 	},

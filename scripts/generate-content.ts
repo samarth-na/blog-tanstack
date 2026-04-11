@@ -2,10 +2,10 @@ import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import {
 	extractBody,
+	type FrontmatterValue,
 	getArrayValue,
 	getStringValue,
 	parseFrontmatter,
-	type FrontmatterValue,
 } from "../src/lib/frontmatter";
 
 type GeneratedContentEntry = {
@@ -80,9 +80,7 @@ async function getNowPageContent(rootPath: string): Promise<string> {
 		try {
 			const source = await readFile(path.join(rootPath, candidate), "utf8");
 			return extractBody(source);
-		} catch {
-			continue;
-		}
+		} catch {}
 	}
 
 	throw new Error(
